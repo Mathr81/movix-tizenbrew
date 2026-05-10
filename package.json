@@ -1,0 +1,14 @@
+{
+  "name": "movix-tizenbrew",
+  "version": "1.0.0",
+  "description": "Movix streaming app wrapper for Samsung Tizen TVs via TizenBrew",
+  "keywords": ["tizenbrew"],
+  "author": "Mathr81",
+  "license": "MIT",
+  "tizenbrew": {
+    "appName": "Movix",
+    "url": "https://movix.cash",
+    "injectScript": "./inject.js",
+    "injectStyle": "./inject.css"
+  }
+}
